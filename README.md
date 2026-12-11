@@ -3,7 +3,7 @@
 **Bringing voice-first, bilingual Maths and Science tutoring to students in Indian tribal languages (featuring Bhili).**
 
 - **Live Tribal App:** https://stepsparc.iitd.ac.in/tribal
-- **Demo Video:** *(To be added)*
+- **Demo Video:** [Watch Demo Video](https://drive.google.com/file/d/1d9gKJYk31B91sDO_89bpCA6wgoF5K6Aa/view?usp=sharing)
 
 ## Why This Exists
 
