@@ -35,6 +35,10 @@ Most school textbooks and digital learning tools for Classes 6 to 9 are only ava
 ### Student Progress Tracking
 ![Chapter-by-chapter progress summary](assets/progress-tracker.png)
 
+## Acknowledgments
+
+Thanks to the **Adivaani team** for their valuable support in making tribal-language learning possible.
+
 ---
 
 *This repository is a product showcase. Application source code and internal components are maintained privately.*
